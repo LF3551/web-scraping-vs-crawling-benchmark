@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this benchmark, code, or methodology, please cite both the repository and the engineering article below."
+title: "Web Scraping vs Web Crawling: One Finds Pages, the Other Takes Data — Reproducible Benchmark (web-scraping-vs-crawling-benchmark)"
+type: software
+authors:
+  - family-names: Aleinikov
+    given-names: Aleksei
+    website: "https://www.alekseialeinikov.com"
+repository-code: "https://github.com/LF3551/web-scraping-vs-crawling-benchmark"
+url: "https://www.alekseialeinikov.com/en/blog/topics/programming/web-scraping-vs-web-crawling-2026"
+license: MIT
+date-released: "2026-12-31"
+preferred-citation:
+  type: article
+  title: "Web Scraping vs Web Crawling: One Finds Pages, the Other Takes Data"
+  authors:
+    - family-names: Aleinikov
+      given-names: Aleksei
+      website: "https://www.alekseialeinikov.com"
+  journal: "Aleksei Aleinikov Engineering Journal"
+  issn: "3057-7128"
+  year: 2026
+  month: 7
+  url: "https://www.alekseialeinikov.com/en/blog/topics/programming/web-scraping-vs-web-crawling-2026"
